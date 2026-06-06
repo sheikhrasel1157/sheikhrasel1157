@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Rasel Sheikh 👋
 
-<!--
-**sheikhrasel1157/sheikhrasel1157** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Java, Cybersecurity, AI, and Data Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning and building projects to improve my skills
+
+📍 Bangladesh
+
+## Skills
+
+* Java
+* Python
+* HTML
+* CSS
+* JavaScript
+* Git & GitHub
+* MySQL
+* Linux
+
+## Connect with Me
+
+* LinkedIn: https://www.linkedin.com/in/rasel-sheikh-09745b290/
+
+## Resume
+
+📄 [View My Resume](https://github.com/sheikhrasel1157/resume/blob/main/Resume_Rasel%20Sheikh.pdf)
+
+## Current Goals
+
+* Improve Java development skills
+* Learn advanced Python and Data Analytics
+* Build real-world software projects
+* Explore Cybersecurity and AI
+
